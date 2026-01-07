@@ -8,7 +8,7 @@ public class StringDemo {
 
         String message = "Hello world!";
 
-        String extra = "I love to code";
+        String extra = "I love to code!";
 
         System.out.println(message + " " + extra);
 
